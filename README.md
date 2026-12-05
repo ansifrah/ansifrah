@@ -11,7 +11,7 @@ Interested in software engineering, data structures and algorithms, and applied 
 | Languages | C++, Python, SQL |
 | Computer Science | Data Structures & Algorithms, Object-Oriented Programming, C++ STL |
 | Machine Learning | scikit-learn, XGBoost, NumPy, pandas, Matplotlib |
-| Developer Tools | Git, GitHub, Make |
+| Developer Tools | Git, GitHub |
 
 ## Featured Projects
 
